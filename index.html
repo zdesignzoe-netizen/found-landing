@@ -1,144 +1,138 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>FOUND — Coming soon</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-  <style>
-      :root{
-            --ink:#0B0B0A;
-            --panel:#161615;
-            --panel-border:#242422;
-            --warm-white:#F5F3EE;
-            --charcoal:#9A9A93;
-            --muted:#5F5F58;
-            --c1:#FF6DAE; --c2:#FF9E4A; --c3:#4ED6B3; --c4:#6B7CFF; --c5:#C084F5;
-      }
-      *{box-sizing:border-box; margin:0; padding:0;}
-      body{
-            background:var(--ink); color:var(--warm-white);
-            font-family:'Inter', sans-serif;
-            min-height:100vh; display:flex; flex-direction:column;
-            -webkit-font-smoothing:antialiased;
-            overflow-x:hidden;
-      }
-      @media (prefers-reduced-motion: reduce){
-            *{ animation-duration:0.001ms !important; animation-iteration-count:1 !important; }
-      }
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FOUND — Coming soon</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#0B0B0A;
+    --panel:#161615;
+    --panel-border:#242422;
+    --warm-white:#F5F3EE;
+    --charcoal:#9A9A93;
+    --muted:#5F5F58;
+    --c1:#FF6DAE; --c2:#FF9E4A; --c3:#4ED6B3; --c4:#6B7CFF; --c5:#C084F5;
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  body{
+    background:var(--ink); color:var(--warm-white);
+    font-family:'Inter', sans-serif;
+    min-height:100vh; display:flex; flex-direction:column;
+    -webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
+  }
+  @media (prefers-reduced-motion: reduce){
+    *{ animation-duration:0.001ms !important; animation-iteration-count:1 !important; }
+  }
 
-      main{
-            flex:1; display:flex; align-items:center; justify-content:center;
-            position:relative; padding:40px 24px; text-align:center;
-      }
+  main{
+    flex:1; display:flex; align-items:center; justify-content:center;
+    position:relative; padding:40px 24px; text-align:center;
+  }
 
-      .orbit-wrap{
-            position:absolute; top:50%; left:50%; transform:translate(-50%,-50%);
-            width:560px; height:560px; z-index:0; pointer-events:none;
-      }
-      .orbit-ring{ position:absolute; inset:0; border-radius:50%; border:1px dashed rgba(245,243,238,0.08); }
-      .orbit-ring.r2{ inset:60px; }
-      .orbit-ring.r3{ inset:120px; }
-      .dot{ position:absolute; width:9px; height:9px; border-radius:50%; box-shadow:0 0 16px currentColor; }
-      .spin-slow{ animation:spin 46s linear infinite; }
-      .spin-slow-rev{ animation:spinrev 60s linear infinite; }
-      .spin-mid{ animation:spin 34s linear infinite; }
-      @keyframes spin{ from{ transform:rotate(0deg);} to{ transform:rotate(360deg);} }
-      @keyframes spinrev{ from{ transform:rotate(360deg);} to{ transform:rotate(0deg);} }
+  .orbit-wrap{
+    position:absolute; top:50%; left:50%; transform:translate(-50%,-50%);
+    width:560px; height:560px; z-index:0; pointer-events:none;
+  }
+  .orbit-ring{ position:absolute; inset:0; border-radius:50%; border:1px dashed rgba(245,243,238,0.08); }
+  .orbit-ring.r2{ inset:60px; }
+  .orbit-ring.r3{ inset:120px; }
+  .dot{ position:absolute; width:9px; height:9px; border-radius:50%; box-shadow:0 0 16px currentColor; }
+  .spin-slow{ animation:spin 46s linear infinite; }
+  .spin-slow-rev{ animation:spinrev 60s linear infinite; }
+  .spin-mid{ animation:spin 34s linear infinite; }
+  @keyframes spin{ from{ transform:rotate(0deg);} to{ transform:rotate(360deg);} }
+  @keyframes spinrev{ from{ transform:rotate(360deg);} to{ transform:rotate(0deg);} }
 
-      .content{ position:relative; z-index:2; max-width:480px; }
+  .content{ position:relative; z-index:2; max-width:480px; }
 
-      .logo{
-            font-family:'Plus Jakarta Sans'; font-weight:800; font-size:32px; letter-spacing:-0.01em; margin-bottom:28px;
-      }
-      .logo .o{
-            background:conic-gradient(from 200deg, var(--c1), var(--c2), var(--c3), var(--c4), var(--c5), var(--c1));
-            -webkit-background-clip:text; background-clip:text; color:transparent;
-      }
+  .logo{
+    font-family:'Plus Jakarta Sans'; font-weight:800; font-size:32px; letter-spacing:-0.01em; margin-bottom:28px;
+  }
+  .logo .o{
+    background:conic-gradient(from 200deg, var(--c1), var(--c2), var(--c3), var(--c4), var(--c5), var(--c1));
+    -webkit-background-clip:text; background-clip:text; color:transparent;
+  }
 
-      .eyebrow{
-            font-size:12px; letter-spacing:0.14em; text-transform:uppercase; color:var(--muted); margin-bottom:22px;
-      }
+  .eyebrow{
+    font-size:12px; letter-spacing:0.14em; text-transform:uppercase; color:var(--muted); margin-bottom:22px;
+  }
 
-      h1{
-            font-family:'Plus Jakarta Sans'; font-weight:700;
-            font-size:clamp(26px, 5vw, 38px); line-height:1.25; letter-spacing:-0.01em;
-            margin-bottom:16px;
-      }
+  h1{
+    font-family:'Plus Jakarta Sans'; font-weight:700;
+    font-size:clamp(26px, 5vw, 38px); line-height:1.25; letter-spacing:-0.01em;
+    margin-bottom:16px;
+  }
 
-      .sub{ font-size:15.5px; color:var(--charcoal); line-height:1.65; margin-bottom:36px; }
+  .sub{ font-size:15.5px; color:var(--charcoal); line-height:1.65; margin-bottom:36px; }
 
-      form{
-            display:flex; gap:10px; flex-wrap:wrap; justify-content:center; margin-bottom:16px;
-      }
-      input[type="text"], input[type="email"]{
-            flex:1 1 200px; max-width:240px;
-            background:var(--panel); border:1px solid var(--panel-border); color:var(--warm-white);
-            border-radius:9px; padding:14px 16px; font-size:14.5px; font-family:'Inter';
-      }
-      input[type="text"]::placeholder, input[type="email"]::placeholder{ color:var(--muted); }
-      input[type="text"]:focus-visible, input[type="email"]:focus-visible{ outline:2px solid var(--c4); outline-offset:2px; }
-      button{
-            padding:14px 24px; border-radius:9px; font-weight:600; font-size:14.5px; border:none; cursor:pointer;
-            background:conic-gradient(from 200deg, var(--c1), var(--c2), var(--c3), var(--c4), var(--c5), var(--c1));
-            color:var(--ink); transition:transform 0.15s ease;
-      }
-      button:hover{ transform:translateY(-1px); }
-      button:focus-visible{ outline:2px solid var(--warm-white); outline-offset:2px; }
+  form{
+    display:flex; gap:10px; flex-wrap:wrap; justify-content:center; margin-bottom:16px;
+  }
+  input[type="text"], input[type="email"]{
+    flex:1 1 200px; max-width:240px;
+    background:var(--panel); border:1px solid var(--panel-border); color:var(--warm-white);
+    border-radius:9px; padding:14px 16px; font-size:14.5px; font-family:'Inter';
+  }
+  input[type="text"]::placeholder, input[type="email"]::placeholder{ color:var(--muted); }
+  input[type="text"]:focus-visible, input[type="email"]:focus-visible{ outline:2px solid var(--c4); outline-offset:2px; }
+  button{
+    padding:14px 24px; border-radius:9px; font-weight:600; font-size:14.5px; border:none; cursor:pointer;
+    background:conic-gradient(from 200deg, var(--c1), var(--c2), var(--c3), var(--c4), var(--c5), var(--c1));
+    color:var(--ink); transition:transform 0.15s ease;
+  }
+  button:hover{ transform:translateY(-1px); }
+  button:focus-visible{ outline:2px solid var(--warm-white); outline-offset:2px; }
 
-      .status{ font-size:13px; color:var(--charcoal); min-height:18px; }
-      .status.success{ color:#7ED9A0; }
+  .status{ font-size:13px; color:var(--charcoal); min-height:18px; }
+  .status.success{ color:#7ED9A0; }
 
-      .count{ font-size:12.5px; color:var(--muted); margin-top:6px; }
+  .count{ font-size:12.5px; color:var(--muted); margin-top:6px; }
 
-      footer{ padding:28px 24px; text-align:center; font-size:12.5px; color:var(--muted); }
-      footer p{ margin:0; }
-      footer .collab{ margin-top:8px; }
-      footer .collab a{ color:var(--charcoal); text-decoration:underline; }
-      footer .collab a:hover{ color:var(--warm-white); }
-    </style>
-  </head>
-  <body>
+  footer{ padding:28px 24px; text-align:center; font-size:12.5px; color:var(--muted); }
+  footer p{ margin:0; }
+  footer .collab{ margin-top:8px; }
+  footer .collab a{ color:var(--charcoal); text-decoration:underline; }
+  footer .collab a:hover{ color:var(--warm-white); }
+</style>
+</head>
+<body>
 
-    <main>
-        <div class="orbit-wrap" aria-hidden="true">
-              <div class="orbit-ring spin-slow"></div>div>
-              <div class="orbit-ring r2 spin-slow-rev"></div>div>
-              <div class="orbit-ring r3 spin-mid"></div>div>
-              <div class="orbit-ring spin-slow"><div class="dot" style="top:-4px; left:50%; background:var(--c1); color:var(--c1);"></div>div></div>div>
-              <div class="orbit-ring r2 spin-slow-rev"><div class="dot" style="top:50%; right:-4px; background:var(--c3); color:var(--c3);"></div>div></div>div>
-              <div class="orbit-ring r3 spin-mid"><div class="dot" style="bottom:-4px; left:30%; background:var(--c4); color:var(--c4);"></div>div></div>div>
-              <div class="orbit-ring spin-slow-rev"><div class="dot" style="top:20%; left:-4px; background:var(--c5); color:var(--c5);"></div>div></div>div>
-        </div>div>
+<main>
+  <div class="orbit-wrap" aria-hidden="true">
+    <div class="orbit-ring spin-slow"></div>
+    <div class="orbit-ring r2 spin-slow-rev"></div>
+    <div class="orbit-ring r3 spin-mid"></div>
+    <div class="orbit-ring spin-slow"><div class="dot" style="top:-4px; left:50%; background:var(--c1); color:var(--c1);"></div></div>
+    <div class="orbit-ring r2 spin-slow-rev"><div class="dot" style="top:50%; right:-4px; background:var(--c3); color:var(--c3);"></div></div>
+    <div class="orbit-ring r3 spin-mid"><div class="dot" style="bottom:-4px; left:30%; background:var(--c4); color:var(--c4);"></div></div>
+    <div class="orbit-ring spin-slow-rev"><div class="dot" style="top:20%; left:-4px; background:var(--c5); color:var(--c5);"></div></div>
+  </div>
 
-        <div class="content">
-              <div class="logo">F<span class="o">O</span>span>UND</div>div>
-              <p class="eyebrow">Coming soon to Sydney</p>p>
-              <h1>Everyone deserves to feel like they belong.</h1>
-            <p class="sub">FOUND is a community for LGBTQ+ people — friends, dating, sports and social events, and everything in between. Join the waitlist to hear about our first meetups.</p>p>
-        
-            <div id="beehiiv-embed" style="margin: 8px auto 0; width: 100%; max-width: 420px;">
-                  <script async src="https://subscribe-forms.beehiiv.com/v3/loader.js" data-beehiiv-form="ff6bb65e-e97e-40fe-8f08-d7684e99eb6c"></script>
-            </div>div>
-        </div>div>
-    </main>
-  
-  <footer>
-      <p>Your people. Your place.</p>
-    <p class="collab">Brand, queer club, or community group? We're open to collaborations — <a href="https://instagram.com/found.community" target="_blank" rel="noopener">send us a message on Instagram</a>a>.</p>
-  </footer>
-  
-  <script>
-      // Waitlist signups are now handled directly by the embedded Beehiiv form above.
-  </script>
+  <div class="content">
+    <div class="logo">F<span class="o">O</span>UND</div>
+    <p class="eyebrow">Coming soon to Sydney's Northern Beaches</p>
+    <h1>Everyone deserves to feel like they belong.</h1>
+    <p class="sub">FOUND is a community for LGBTQ+ people — friends, dating, sports and social events, and everything in between. Join the waitlist to hear about our first meetups.</p>
 
-  </body>
-</html>html>
-  </script></p>
-  </footer></h1>
-    </main>
-  </body>
-  </style></title>
-  </head>
+    <div id="beehiiv-embed" style="margin: 8px auto 0; width: 100%; max-width: 420px;">
+      <script async src="https://subscribe-forms.beehiiv.com/v3/loader.js" data-beehiiv-form="ff6bb65e-e97e-40fe-8f08-d7684e99eb6c"></script>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <p>Your people. Your place.</p>
+  <p class="collab">Brand, queer club, or community group? We're open to collaborations — <a href="https://instagram.com/found.community" target="_blank" rel="noopener">send us a message on Instagram</a>.</p>
+</footer>
+
+<script>
+  // Waitlist signups are now handled directly by the embedded Beehiiv form above.
+</script>
+
+</body>
+</html>
